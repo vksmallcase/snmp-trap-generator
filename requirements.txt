@@ -1,0 +1,16 @@
+# requirements.txt
+
+# For SNMP trap generation and decoding
+pysnmp>=4.4.12
+
+# For CLI enhancements and colored output
+rich>=12.6.0
+
+# For YAML-based config or MIB mapping
+pyyaml>=6.0
+
+# For logging and structured output
+loguru>=0.7.2
+
+# For testing and mocking
+pytest==7.0.1
